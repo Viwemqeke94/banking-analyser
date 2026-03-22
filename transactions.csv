@@ -1,0 +1,26 @@
+transaction_id,account_id,transaction_type,amount,balance_after,transaction_date,description,channel,status
+T001,A001,Debit,1500.00,13750.75,2024-01-05,Grocery shopping,Card,completed
+T002,A001,Credit,5000.00,18750.75,2024-01-10,Salary deposit,EFT,completed
+T003,A002,Credit,2000.00,44000.00,2024-01-12,Transfer in,App,completed
+T004,A003,Debit,320.50,8000.00,2024-01-08,ATM withdrawal,ATM,completed
+T005,A004,Credit,25000.00,150000.00,2024-01-15,Business income,EFT,completed
+T006,A005,Debit,800.00,,2024-01-20,Online purchase,Card,completed
+T007,A006,Credit,15000.00,515000.00,2024-01-22,Interest payment,System,completed
+T008,A007,Debit,200.00,3000.00,2024-01-25,ATM withdrawal,ATM,completed
+T009,A008,Credit,1800.00,20700.25,2024-01-28,Freelance payment,EFT,completed
+T010,A009,Debit,50.00,400.00,2024-01-30,Bank charges,System,completed
+T011,A010,Debit,12000.00,55800.00,2024-02-01,Rent payment,EFT,completed
+T012,A011,Credit,3000.00,12100.50,2024-02-03,Part time income,EFT,completed
+T013,A012,Debit,500.00,1800.00,2024-02-05,Grocery shopping,Card,completed
+T014,A013,Credit,10000.00,98000.00,2024-02-08,Investment return,EFT,completed
+T015,A014,Debit,5000.00,245000.00,2024-02-10,Early withdrawal,Branch,completed
+T016,A001,Debit,2200.00,16550.75,2024-02-12,Clothing store,Card,completed
+T017,A002,Debit,500.00,43500.00,2024-02-14,Transfer out,App,completed
+T018,A003,Credit,1500.00,9500.00,2024-02-18,Refund,EFT,completed
+T019,A004,Debit,8000.00,142000.00,2024-02-20,Equipment purchase,EFT,completed
+T020,A010,Credit,20000.00,75800.00,2024-02-25,Project payment,EFT,completed
+T021,A001,DEBIT,3100.00,13450.75,2024-03-01,Car insurance,debit order,completed
+T022,A006,Credit,8000.00,523000.00,2024-03-05,Interest payment,system,completed
+T023,A007,debit,150.00,2850.00,2024-03-08,Coffee shop,card,completed
+T024,A011,Debit,200.00,11900.50,2024-03-10,ATM withdrawal,ATM,completed
+T025,A015,Credit,18000.00,23600.75,2024-03-15,Salary deposit,EFT,completed

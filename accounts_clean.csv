@@ -1,0 +1,14 @@
+account_id,customer_id,account_type,account_number,balance,currency,opened_on,status,branch
+A001,C001,Cheque,10001001,15250.75,ZAR,2020-01-15,Active,Johannesburg Cbd
+A002,C001,Savings,10001002,42000.0,ZAR,2020-03-01,Active,Johannesburg Cbd
+A003,C002,Cheque,10002001,8320.5,ZAR,2019-06-20,Active,Bloemfontein
+A004,C003,Savings,10003001,125000.0,ZAR,2021-01-30,Active,Durban North
+A006,C005,Fixed Deposit,10005001,500000.0,ZAR,2018-01-20,Active,Cape Town Cbd
+A007,C006,Cheque,10006001,3200.0,ZAR,2022-04-05,Active,Johannesburg Cbd
+A008,C007,Savings,10007001,18900.25,ZAR,2020-02-14,Active,Cape Town Cbd
+A009,C008,Cheque,10008001,450.0,ZAR,2021-05-01,Inactive,Johannesburg Cbd
+A011,C010,Savings,10010001,9100.5,ZAR,2020-04-18,Active,Cape Town Cbd
+A012,C011,Cheque,10011001,2300.0,ZAR,2022-06-10,Active,Johannesburg Cbd
+A013,C012,Savings,10012001,88000.0,ZAR,2019-02-28,Active,Durban North
+A014,C013,Fixed Deposit,10013001,250000.0,ZAR,2018-05-15,Active,Bloemfontein
+A015,C014,Cheque,10014001,5600.75,ZAR,2023-07-01,Active,Johannesburg Cbd

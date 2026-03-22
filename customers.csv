@@ -1,0 +1,16 @@
+customer_id,full_name,id_number,gender,date_of_birth,phone,email,province,city,registered_on,status
+C001,Thabo Nkosi,8501015800083,Male,1985-01-01,0821234567,thabo@gmail.com,Gauteng,Johannesburg,2020-01-15,active
+C002,mary van der berg,7203025900084,female,1972-03-02,0791234567,,Free State,Bloemfontein,2019-06-20,Active
+C003,SIPHO DLAMINI,9004016100085,MALE,1990-04-01,0831234567,sipho@gmail.com,KwaZulu-Natal,Durban,2021-01-30,active
+C004,Lerato Mokoena,,Female,1995-07-15,0841234567,lerato@gmail.com,Gauteng,Pretoria,2021-03-10,active
+C005,Johannes Pretorius,6505015700086,Male,1965-05-01,082 123 4568,johannes@gmail.com,Western Cape,Cape Town,2018-01-20,ACTIVE
+C006,Nomsa Zulu,9212026300087,Female,1992-12-02,0851234567,nomsa@gmail.com,Gauteng,Johannesburg,2022-04-05,active
+C007,david hendricks,7808015500088,male,1978-08-01,0851234567,david@gmail.com,Western Cape,Cape Town,2020-02-14,active
+C008,Puleng Motsepe,8907026700089,Female,1989-07-02,0861234567,,Gauteng,Johannesburg,2021-05-01,inactive
+C009,ANDILE KHUMALO,,MALE,1983-11-10,0871234567,andile@gmail.com,KwaZulu-Natal,Durban,2019-03-22,active
+C010,sara smith,8603026100090,female,1986-03-02,083 987 6543,sara@gmail.com,Western Cape,Cape Town,2020-04-18,Active
+C011,Bongani Sithole,9301017200091,Male,1993-01-01,0881234567,bongani@gmail.com,Gauteng,Johannesburg,2022-06-10,active
+C012,Fatima Mahomed,7505026400092,Female,1975-05-02,0891234567,,KwaZulu-Natal,Durban,2019-02-28,active
+C013,PIETER BOTHA,6812015300093,MALE,1968-12-01,0901234567,pieter@gmail.com,Free State,Bloemfontein,2018-05-15,ACTIVE
+C014,lindiwe dube,9506026800094,female,1995-06-02,082 456 7890,lindiwe@gmail.com,Gauteng,Johannesburg,2023-07-01,active
+C015,Mpho Kgosana,,Male,1980-03-15,0921234567,mpho@gmail.com,Gauteng,Johannesburg,2020-03-30,inactive
